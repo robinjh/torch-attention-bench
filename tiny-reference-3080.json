@@ -1,0 +1,25 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "checks": [
+    {
+      "dtype": "fp32",
+      "math_reference_relative_errors": [
+        8.350264659576824e-08,
+        2.050409987164991e-07,
+        1.9023959523498727e-07,
+        1.0041867346768436e-07
+      ],
+      "causal_prefix_max_abs": 0.0
+    },
+    {
+      "dtype": "bf16",
+      "math_reference_relative_errors": [
+        0.002613042124527445,
+        0.004343742486176574,
+        0.004576784058531138,
+        0.0025409360493938373
+      ],
+      "causal_prefix_max_abs": 0.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "checks": [
+    {
+      "dtype": "fp32",
+      "math_reference_relative_errors": [
+        8.482614157064345e-08,
+        2.1106883621883926e-07,
+        1.9023959528417058e-07,
+        1.004186734690718e-07
+      ],
+      "causal_prefix_max_abs": 0.0
+    },
+    {
+      "dtype": "bf16",
+      "math_reference_relative_errors": [
+        0.0026130421245274447,
+        0.004343742486176616,
+        0.00457678405853113,
+        0.002540936049393843
+      ],
+      "causal_prefix_max_abs": 0.0
+    }
+  ]
+}
