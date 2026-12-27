@@ -52,7 +52,7 @@ python validate_large.py
 
 The 3080 had lower medians on all eight matched extension conditions. For B=8,H=16,L=4096, hot 6.136 / 5.573 ms and rotating 6.204 / 5.573 ms (5080 / 3080). This **did not** support attributing the earlier counterintuitive result simply to the small grid or hot input. Kernel implementation, architecture-specific scheduling, clocks and host differences remain plausible, not verified causes. A profiler with SM occupancy, memory traffic and clock measurements would be required to explain the result. Do not extrapolate it to other backends, full-model throughput or hardware superiority.
 
-All extension records (16) and 112 timing groups independently validated. Raw JSON, CSV summary, tiny reference, code, validators and Gemini method critique are retained. Short-case measurements can include dispatch gaps and warmup/boost variability; individual timing group means are not independent per-call samples. Both experiments are synthetic and private until publication is authorized.
+All extension records (16) and 112 timing groups independently validated. Raw JSON, CSV summary, tiny reference, code, validators and Gemini method critique are retained. Short-case measurements can include dispatch gaps and warmup/boost variability; individual timing group means are not independent per-call samples. Both experiments use synthetic inputs; this public snapshot contains the benchmark code and recorded measurements.
 
 
 ## Publication scope
